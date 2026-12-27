@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+:root{--pink:#e346d1;--green:#75e33e;--ink:#101019;--panel:#1c1a28;--muted:#aaa5b5}
+body{margin:0;background:#080910;color:#f7f4fa;font-family:Arial,Helvetica,sans-serif;min-height:100vh;padding:0 12px 24px}
+.demo-warning{position:sticky;top:0;z-index:10;text-align:center;background:#b9f36a;color:#17220c;font-size:10px;font-weight:900;letter-spacing:.13em;padding:8px}
+.phone{width:min(100%,430px);min-height:850px;margin:12px auto;background:radial-gradient(ellipse at 54% 26%,#33243d 0,#181522 43%,#10111a 80%);border:1px solid #2b2734;border-radius:25px;overflow:hidden;box-shadow:0 24px 80px #0009;padding-bottom:76px}
+.status{height:35px;padding:10px 19px 0;display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#f5f0f8}
+.appbar{height:56px;display:flex;align-items:center;justify-content:center;position:relative;font-size:16px}
+.appbar button{position:absolute;border:0;background:none;color:#eee;font-size:28px}.back{left:15px}.more{right:17px}
+.green-note{background:var(--green);color:#19300d;text-align:center;padding:12px 8px;font-size:12px;font-weight:800;letter-spacing:.01em}
+.balance-block{padding:34px 26px 14px}
+.muted{font-size:13px;color:#c2bdca}
+.big-balance{font-size:39px;font-weight:800;letter-spacing:-1.5px;margin:14px 0 22px;white-space:nowrap}
+.big-balance small{font-size:17px}
+.metrics{display:flex;gap:42px}.metrics div{display:grid;gap:8px}
+.metrics span,.account-value small{font-size:11px;color:#aaa5b3}.metrics strong{font-size:14px}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);padding:12px 12px 4px;gap:8px}
+.actions button{border:0;background:none;color:#f7f1f8;display:flex;flex-direction:column;align-items:center;gap:9px;font-size:12px;font-weight:700;line-height:1.25}
+.actions i{font-style:normal;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ed4bd9,#d33bc8);box-shadow:0 0 26px #dc3ecb30;font-size:31px}
+.dots{text-align:center;color:#fff;font-size:20px;letter-spacing:8px;margin:8px 0 18px}.dots span{color:#555064}
+.panel{margin:0 13px 14px;background:var(--panel);border-radius:15px;padding:16px 13px}
+.panel-title{font-size:14px;font-weight:700;margin-bottom:13px;display:flex;justify-content:space-between}
+.panel-title span{font-size:21px;color:#b9b3c2}.panel-title button{border:0;background:none;color:#e75bd7}
+.account-row{display:flex;align-items:center;gap:10px;padding:13px 0;border-top:1px solid #302d3b}
+.bank-icon{width:39px;height:39px;flex:0 0 39px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:18px;color:white}
+.account-name,.account-value,.tx-info{display:grid;gap:5px;min-width:0}
+.account-name b,.tx-info b{font-size:12px}.account-name small,.tx-info small{font-size:10px;color:#aaa5b3}
+.account-value{margin-left:auto;text-align:right}.account-value b{font-size:12px;white-space:nowrap}
+.transaction{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid #302d3b}
+.merchant{width:37px;height:37px;flex:0 0 37px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800}
+.dea{background:#df40cf}.green{background:#087c59}
+.transaction>strong{margin-left:auto;font-size:11px;white-space:nowrap}.negative{color:#f15b79}
+.screen{display:none}.screen.active{display:block}
+.page-title{font-size:21px;font-weight:800;padding:25px 23px 16px}
+.inner-note{margin:0 13px;border-radius:4px}
+.total{padding:25px 23px 14px}.total-value{font-size:35px;font-weight:800;letter-spacing:-1.3px;margin:9px 0}
+.subline{font-size:12px;color:#aaa5b3}.subline b{color:#eee}
+.limit{margin-top:20px;background:#858ca4;color:white;border-radius:9px;padding:12px;font-size:12px;display:flex;justify-content:space-between}
+.account-actions{padding-top:20px;padding-bottom:25px}.account-list{margin-top:0}
+.bottom-nav{position:fixed;z-index:5;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,430px);height:68px;background:#171622f2;border:1px solid #373140;border-bottom:0;border-radius:17px 17px 0 0;display:grid;grid-template-columns:repeat(5,1fr);padding:7px 3px calc(7px + env(safe-area-inset-bottom));backdrop-filter:blur(15px)}
+.bottom-nav button{border:0;background:none;color:#aaa5b3;font-size:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.bottom-nav button span{font-size:19px}.bottom-nav button.selected{color:#e65bd5}
+.toast{position:fixed;z-index:12;left:50%;bottom:85px;transform:translate(-50%,20px);opacity:0;background:#f2dff0;color:#29172a;border-radius:12px;padding:12px 16px;font-size:12px;max-width:90%;text-align:center;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:480px){body{padding:0;background:#10111a}.phone{width:100%;margin:0 auto;border-radius:0;border:0;min-height:100dvh}.demo-warning{font-size:9px}.big-balance{font-size:clamp(31px,9vw,38px)}.actions i{width:72px;height:72px}}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100e19"><title>FinUI — DEMO</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-warning">DEMO · ВЫМЫШЛЕННЫЕ ДАННЫЕ · НЕ БАНК</div>
+<div class="phone">
+  <header class="status"><span>15:02 ◉</span><span>◈ ▮▮▮ ▰ 90%</span></header>
+  <header class="appbar"><button class="back" aria-label="Назад">‹</button><b>FinUI · DEMO</b><button class="more">⌄</button></header>
+  <div class="green-note">До 18% годовых — пример информационного баннера</div>
+
+  <main>
+    <section id="cardScreen" class="screen active">
+      <div class="balance-block">
+        <div class="muted">Баланс на картці</div>
+        <div class="big-balance">−60 185.40 <small>₴</small></div>
+        <div class="metrics">
+          <div><span>Кредитный лимит</span><strong>0.00 ₴</strong></div>
+          <div><span>Використано</span><strong>60 185.40 ₴</strong></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button data-note="Перевод — демонстрационный экран"><i>⇄</i><span>Переказ</span></button>
+        <button data-note="Пополнение — демонстрационный экран"><i>⇩</i><span>Поповнити<br>картку</span></button>
+        <button data-note="Платежи — демонстрационный экран"><i>▦</i><span>Наші платежі</span></button>
+      </div>
+      <div class="dots">• <span>•</span></div>
+      <div class="panel">
+        <div class="panel-title">Картки <span>›</span></div>
+        <div class="account-row">
+          <div class="bank-icon">▰</div><div class="account-name"><b>О.Картка+</b><small>Кредитна</small></div>
+          <div class="account-value"><b>−60 185.40 ₴</b><small>Доступний залишок</small></div>
+        </div>
+        <div class="account-row">
+          <div class="bank-icon">▰</div><div class="account-name"><b>Виплата USD</b><small>Дебетна</small></div>
+          <div class="account-value"><b>−1 338.77 $</b><small>Баланс</small></div>
+        </div>
+      </div>
+      <div class="panel transaction-panel">
+        <div class="panel-title">Останні операції <button id="allTransactions">Усі</button></div>
+        <article class="transaction"><div class="merchant dea">DB</div><div class="tx-info"><b>IDEA BANK</b><small>Списання коштів · 23 квітня 2024</small></div><strong class="negative">−3 000 ₴</strong></article>
+        <article class="transaction"><div class="merchant green">◉</div><div class="tx-info"><b>Ощадбанк</b><small>Переказ на картку · 28 лютого 2024</small></div><strong class="negative">−320.00 ₴</strong></article>
+        <article class="transaction"><div class="merchant green">↗</div><div class="tx-info"><b>ПриватБанк</b><small>Переказ на картку</small></div><strong class="negative">−1 000 ₴</strong></article>
+      </div>
+    </section>
+
+    <section id="accountsScreen" class="screen">
+      <div class="page-title">Всі рахунки</div>
+      <div class="green-note inner-note">До 18% річних — приклад інформаційного банера</div>
+      <div class="total">
+        <div class="muted">Власні кошти:</div><div class="total-value">−181 894.81 ₴</div>
+        <div class="subline">Доступний ліміт: <b>−121 709.47 ₴</b></div>
+        <div class="limit"><span>Цінний обмеження</span><b>ⓘ</b></div>
+      </div>
+      <div class="actions account-actions">
+        <button data-note="Депозиты — демонстрационный экран"><i>▣</i><span>Депозити</span></button>
+        <button data-note="Кредиты — демонстрационный экран"><i>◔</i><span>Кредити</span></button>
+        <button data-note="Операции — демонстрационный экран"><i>▦</i><span>Операції</span></button>
+      </div>
+      <div class="panel account-list">
+        <div class="account-row">
+          <div class="bank-icon">▰</div><div class="account-name"><b>О.Картка+</b><small>Кредитна картка</small></div>
+          <div class="account-value"><b>−60 185.40 ₴</b><small>Доступно</small></div>
+        </div>
+        <div class="account-row">
+          <div class="bank-icon">＄</div><div class="account-name"><b>Виплата USD</b><small>Дебетна картка</small></div>
+          <div class="account-value"><b>−1 338.77 $</b><small>Баланс</small></div>
+        </div>
+        <div class="account-row">
+          <div class="bank-icon">▣</div><div class="account-name"><b>Рахунок UAH</b><small>Поточний рахунок</small></div>
+          <div class="account-value"><b>2 450.00 ₴</b><small>Баланс</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <nav class="bottom-nav">
+    <button data-tab="cardScreen" class="selected"><span>▤</span>Картки</button>
+    <button data-note="Раздел «Перекази» — демо"><span>⇄</span>Перекази</button>
+    <button data-tab="accountsScreen"><span>▦</span>Мої рахунки</button>
+    <button data-note="Бонусы — демо"><span>☆</span>Бонуси</button>
+    <button data-note="Профиль — демо"><span>☻</span>Ще</button>
+  </nav>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
